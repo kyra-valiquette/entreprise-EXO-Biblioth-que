@@ -1,0 +1,34 @@
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.deps.json
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.runtimeconfig.json
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.pdb
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Modeles.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Modeles.pdb
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.csproj.AssemblyReference.cache
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.AssemblyInfoInputs.cache
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.AssemblyInfo.cs
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.csproj.CoreCompileInputs.cache
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Biblioth.7D250E73.Up2Date
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\refint\Bibliotheque.Donnees.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.pdb
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.genruntimeconfig.cache
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\ref\Bibliotheque.Donnees.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.deps.json
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.runtimeconfig.json
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Donnees.pdb
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Modeles.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\bin\Debug\net8.0\Bibliotheque.Modeles.pdb
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.csproj.AssemblyReference.cache
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.AssemblyInfoInputs.cache
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.AssemblyInfo.cs
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.csproj.CoreCompileInputs.cache
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Biblioth.7D250E73.Up2Date
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\refint\Bibliotheque.Donnees.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.pdb
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\Bibliotheque.Donnees.genruntimeconfig.cache
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Donnees\obj\Debug\net8.0\ref\Bibliotheque.Donnees.dll

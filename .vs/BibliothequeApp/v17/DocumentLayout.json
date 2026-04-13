@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.console\\menus\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|solutionrelative:bibliotheque.console\\menus\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000003-0000-0000-0000-000000000003}|Bibliotheque.Services\\Bibliotheque.Services.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.services\\bibliothequeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000003-0000-0000-0000-000000000003}|Bibliotheque.Services\\Bibliotheque.Services.csproj|solutionrelative:bibliotheque.services\\bibliothequeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.console\\utils\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|solutionrelative:bibliotheque.console\\utils\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.donnees\\interfaces\\irepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|solutionrelative:bibliotheque.donnees\\interfaces\\irepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000001-0000-0000-0000-000000000001}|Bibliotheque.Modeles\\Bibliotheque.Modeles.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.modeles\\models\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000001-0000-0000-0000-000000000001}|Bibliotheque.Modeles\\Bibliotheque.Modeles.csproj|solutionrelative:bibliotheque.modeles\\models\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|solutionrelative:bibliotheque.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.console\\exercices\\exerciceslinq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|solutionrelative:bibliotheque.console\\exercices\\exerciceslinq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.donnees\\seeders\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|solutionrelative:bibliotheque.donnees\\seeders\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.donnees\\data\\bibliothequecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|solutionrelative:bibliotheque.donnees\\data\\bibliothequecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000001-0000-0000-0000-000000000001}|Bibliotheque.Modeles\\Bibliotheque.Modeles.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.modeles\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000001-0000-0000-0000-000000000001}|Bibliotheque.Modeles\\Bibliotheque.Modeles.csproj|solutionrelative:bibliotheque.modeles\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000001-0000-0000-0000-000000000001}|Bibliotheque.Modeles\\Bibliotheque.Modeles.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.modeles\\models\\emprunt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000001-0000-0000-0000-000000000001}|Bibliotheque.Modeles\\Bibliotheque.Modeles.csproj|solutionrelative:bibliotheque.modeles\\models\\emprunt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.donnees\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000002-0000-0000-0000-000000000002}|Bibliotheque.Donnees\\Bibliotheque.Donnees.csproj|solutionrelative:bibliotheque.donnees\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|c:\\users\\6310411\\downloads\\bibliothequeapp\\bibliotheque.console\\exercices\\exercicesrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1000004-0000-0000-0000-000000000004}|Bibliotheque.Console\\Bibliotheque.Console.csproj|solutionrelative:bibliotheque.console\\exercices\\exercicesrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Menus\\MenuPrincipal.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Console\\Menus\\MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Menus\\MenuPrincipal.cs",
+              "RelativeToolTip": "Bibliotheque.Console\\Menus\\MenuPrincipal.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAiwMEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T20:00:21.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Livre.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Modeles\\Models\\Livre.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Modeles\\Models\\Livre.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Modeles\\Models\\Livre.cs",
+              "RelativeToolTip": "Bibliotheque.Modeles\\Models\\Livre.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwC8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:46:02.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Personne.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Modeles\\Models\\Personne.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Modeles\\Models\\Personne.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Modeles\\Models\\Personne.cs",
+              "RelativeToolTip": "Bibliotheque.Modeles\\Models\\Personne.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAuwHoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:46:01.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExercicesRunner.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Exercices\\ExercicesRunner.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Console\\Exercices\\ExercicesRunner.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Exercices\\ExercicesRunner.cs",
+              "RelativeToolTip": "Bibliotheque.Console\\Exercices\\ExercicesRunner.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:39:00.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleHelper.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Utils\\ConsoleHelper.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Console\\Utils\\ConsoleHelper.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Utils\\ConsoleHelper.cs",
+              "RelativeToolTip": "Bibliotheque.Console\\Utils\\ConsoleHelper.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAqwHIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:36:21.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Program.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Program.cs",
+              "RelativeToolTip": "Bibliotheque.Console\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:34:40.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Seeders\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Donnees\\Seeders\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Seeders\\DatabaseSeeder.cs",
+              "RelativeToolTip": "Bibliotheque.Donnees\\Seeders\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:34:35.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Repositories\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Donnees\\Repositories\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Repositories\\RepositoryBase.cs",
+              "RelativeToolTip": "Bibliotheque.Donnees\\Repositories\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:33:43.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BibliothequeService.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Services\\BibliothequeService.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Services\\BibliothequeService.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Services\\BibliothequeService.cs",
+              "RelativeToolTip": "Bibliotheque.Services\\BibliothequeService.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:33:26.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Interfaces\\IRepositories.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Donnees\\Interfaces\\IRepositories.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Interfaces\\IRepositories.cs",
+              "RelativeToolTip": "Bibliotheque.Donnees\\Interfaces\\IRepositories.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:33:02.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BibliothequeContext.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Data\\BibliothequeContext.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Donnees\\Data\\BibliothequeContext.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Donnees\\Data\\BibliothequeContext.cs",
+              "RelativeToolTip": "Bibliotheque.Donnees\\Data\\BibliothequeContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwBQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:32:24.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExercicesLinq.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Exercices\\ExercicesLinq.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Console\\Exercices\\ExercicesLinq.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Console\\Exercices\\ExercicesLinq.cs",
+              "RelativeToolTip": "Bibliotheque.Console\\Exercices\\ExercicesLinq.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwB4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:31:40.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Emprunt.cs",
+              "DocumentMoniker": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Modeles\\Models\\Emprunt.cs",
+              "RelativeDocumentMoniker": "Bibliotheque.Modeles\\Models\\Emprunt.cs",
+              "ToolTip": "C:\\Users\\6310411\\Downloads\\BibliothequeApp\\Bibliotheque.Modeles\\Models\\Emprunt.cs",
+              "RelativeToolTip": "Bibliotheque.Modeles\\Models\\Emprunt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:46:03.198Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 132,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

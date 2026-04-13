@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Bibliotheque.Console</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Le projet Console a besoin du service, qui dépend des données et des modèles -->
+    <ProjectReference Include="..\Bibliotheque.Services\Bibliotheque.Services.csproj" />
+    <!-- Accès direct au contexte EF Core pour les exercices LINQ -->
+    <ProjectReference Include="..\Bibliotheque.Donnees\Bibliotheque.Donnees.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\bin\Debug\net8.0\Bibliotheque.Modeles.deps.json
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\bin\Debug\net8.0\Bibliotheque.Modeles.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\bin\Debug\net8.0\Bibliotheque.Modeles.pdb
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.AssemblyInfoInputs.cache
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.AssemblyInfo.cs
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.csproj.CoreCompileInputs.cache
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\refint\Bibliotheque.Modeles.dll
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.pdb
+C:\Users\fostsam0\OneDrive - Cégep Marie-Victorin\Downloads\BibliothequeApp_MultiProjet\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\ref\Bibliotheque.Modeles.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\bin\Debug\net8.0\Bibliotheque.Modeles.deps.json
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\bin\Debug\net8.0\Bibliotheque.Modeles.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\bin\Debug\net8.0\Bibliotheque.Modeles.pdb
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.AssemblyInfoInputs.cache
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.AssemblyInfo.cs
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.csproj.CoreCompileInputs.cache
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\refint\Bibliotheque.Modeles.dll
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\Bibliotheque.Modeles.pdb
+C:\Users\6310411\Downloads\BibliothequeApp\Bibliotheque.Modeles\obj\Debug\net8.0\ref\Bibliotheque.Modeles.dll
